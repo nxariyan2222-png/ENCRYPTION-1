@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: html-encryption-pro
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: WEBHOOK_SECRET
+        generateValue: true
+      - key: OWNER_ID
+        value: "8959111543"
+      - key: CHANNEL_ID
+        value: "-1003636772569"
+      - key: CHANNEL_URL
+        value: "https://t.me/MATRIX_TRADER777"
